@@ -2,7 +2,7 @@
 
 I'm Jason, an Honours Computer Science student at **Lakehead University**. I expect to graduate in **May 2027** and I'm looking for junior DevOps and cloud engineering roles in **Toronto, Canada**.
 
-[LinkedIn](https://www.linkedin.com/in/jasonogelle2005/) · [jogelle@lakeheadu.ca](mailto:jogelle@lakeheadu.ca)
+[**Portfolio**](https://jasonogelle.github.io/) · [LinkedIn](https://www.linkedin.com/in/jasonogelle2005/) · [jogelle@lakeheadu.ca](mailto:jogelle@lakeheadu.ca)
 
 ## Why I rolled back a release that returned HTTP 200
 
