@@ -33,7 +33,7 @@ The latest probe succeeded. The five-minute window still included failed probes 
 
 - **Prometheus Python client.** I submitted a [fix for repeated HTTP headers](https://github.com/prometheus/client_python/pull/1337) and a [documentation change on filtering multiprocess metrics](https://github.com/prometheus/client_python/pull/1335). I also shared reproductions for [empty scrapes](https://github.com/prometheus/client_python/issues/1105#issuecomment-8249366708) and [missing metric files](https://github.com/prometheus/client_python/issues/1058#issuecomment-8260495113).
 - **Docker SDK for Python.** I [proposed support for mixed-case registry hostnames](https://github.com/docker/docker-py/pull/3493) with five regression cases, including a check that repository paths stay lowercase.
-- **Helm kind-action.** I [reported a Linux cleanup failure](https://github.com/helm/kind-action/issues/177) and showed how to reproduce it without starting Docker or a cluster.
+- **Helm kind-action.** I [reported a Linux cleanup failure](https://github.com/helm/kind-action/issues/177) and [submitted a fix](https://github.com/helm/kind-action/pull/178) to skip registry removal when the registry is disabled. The regression test runs install-only cleanup without Docker.
 
 ## Skills, training and campus leadership
 
